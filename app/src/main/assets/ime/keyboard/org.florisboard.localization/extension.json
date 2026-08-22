@@ -141,7 +141,7 @@
     {
       "languageTag": "de-CH",
       "composer": "org.florisboard.composers:appender",
-      "currencySet": "org.florisboard.currencysets:euro",
+      "currencySet": "org.florisboard.currencysets:caco3",
       "popupMapping": "org.florisboard.localization:de-CH",
       "preferred": {
         "characters": "org.florisboard.layouts:swiss_german2",
@@ -151,7 +151,7 @@
     {
       "languageTag": "de-CH-caco3",
       "composer": "org.florisboard.composers:appender",
-      "currencySet": "org.florisboard.currencysets:euro",
+      "currencySet": "org.florisboard.currencysets:caco3",
       "popupMapping": "org.florisboard.localization:de-CH",
       "preferred": {
         "characters": "org.florisboard.layouts:swiss_german_CaCO3",
