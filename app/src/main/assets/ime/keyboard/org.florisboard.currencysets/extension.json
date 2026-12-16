@@ -98,9 +98,9 @@
       "label": "CaCO3 (€)",
       "slots": [
         { "code": 8364, "label": "€" },
-        { "code":  162, "label": "/" },
+        { "code":   47, "label": "/" },
         { "code":   36, "label": "$" },
-        { "code":   47, "label": "£" },
+        { "code":  163, "label": "£" },
         { "code": 8364, "label": "€" },
         { "code": 8369, "label": "₱" }
       ]
