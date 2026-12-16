@@ -1,9 +1,9 @@
 [
   [
-    { "code":  -39, "label": "clipboard_select_all_and_copy", "type": "system_gui" },
+    { "code":  -35, "label": "clipboard_select_all", "type": "system_gui" },
+    { "code":  -31, "label": "clipboard_copy", "type": "system_gui" },
     { "code":  -33, "label": "clipboard_paste", "type": "system_gui" },
     { "code":   64, "label": "@" },
-    { "code":   37, "label": "%" },
     { "code":   35, "label": "#" },
     { "code":   45, "label": "-", "popup": {
       "main": { "code":   95, "label": "_" },
