@@ -1,0 +1,64 @@
+{
+  "$": "ime.extension.keyboard",
+  "meta": {
+    "id": "io.github.caco3.swiss_german",
+    "version": "1.0.3",
+    "title": "Swiss German CaCO3",
+    "description": "Swiss German QWERTZ layout, symbols layout, popups and currency set by CaCO3.",
+    "maintainers": [ "caco3" ],
+    "license": "apache-2.0"
+  },
+  "dependencies": [
+    "org.florisboard.composers",
+    "org.florisboard.currencysets",
+    "org.florisboard.layouts",
+    "org.florisboard.localization"
+  ],
+  "currencySets": [
+    {
+      "id": "caco3",
+      "label": "CaCO3 (€)",
+      "slots": [
+        { "code": 8364, "label": "€" },
+        { "code":   47, "label": "/" },
+        { "code":   36, "label": "$" },
+        { "code":  163, "label": "£" },
+        { "code": 8364, "label": "€" },
+        { "code": 8369, "label": "₱" }
+      ]
+    }
+  ],
+  "layouts": {
+    "characters": [
+      {
+        "id": "swiss_german_caco3",
+        "label": "Swiss German CaCO3 (QWERTZ)",
+        "authors": [ "caco3" ],
+        "direction": "ltr"
+      }
+    ],
+    "symbols": [
+      {
+        "id": "western_caco3",
+        "label": "Western CaCO3",
+        "authors": [ "caco3" ],
+        "direction": "ltr"
+      }
+    ]
+  },
+  "popupMappings": [
+    { "id": "de_ch_caco3", "label": "Swiss German CaCO3", "authors": [ "caco3" ] }
+  ],
+  "subtypePresets": [
+    {
+      "languageTag": "de-CH",
+      "composer": "org.florisboard.composers:appender",
+      "currencySet": "io.github.caco3.swiss_german:caco3",
+      "popupMapping": "io.github.caco3.swiss_german:de_ch_caco3",
+      "preferred": {
+        "characters": "io.github.caco3.swiss_german:swiss_german_caco3",
+        "symbols": "io.github.caco3.swiss_german:western_caco3"
+      }
+    }
+  ]
+}
